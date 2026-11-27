@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Bisabaik Agency | Iklan, Konten, Video, Website, AI</title>
+  <meta name="description" content="Agensi digital Bisabaik: iklan berbayar, content plan, video, UGC, e-commerce, website, dan sistem AI. Jelajahi portofolionya sebagai dunia 3D interaktif." />
+  <meta name="theme-color" content="#0e1a1f" />
+  <link rel="canonical" href="https://agency.bisabaik.or.id/" />
+  <meta property="og:title" content="Bisabaik Agency" />
+  <meta property="og:description" content="Jelajahi portofolio agensi digital Bisabaik sebagai dunia 3D interaktif." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://agency.bisabaik.or.id/" />
+  <link rel="icon" href="/favicon.ico" />
+</head>
+<body>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <!-- Layar pembuka -->
+  <section id="intro" class="intro" aria-labelledby="intro-title">
+    <div class="intro__inner">
+      <p class="intro__brand">Bisabaik Agency</p>
+      <h1 id="intro-title">Portofolio kami adalah sebuah dunia.</h1>
+      <p class="intro__sub">Jalan keliling 11 distrik: iklan, content plan, video, UGC, e-commerce, website, sistem, dan AI.</p>
+      <div class="intro__cta">
+        <button id="btn-start" class="btn btn--primary" type="button" disabled>Muat dunia...</button>
+        <button id="btn-quick" class="btn btn--ghost" type="button">Versi cepat</button>
+      </div>
+      <p class="intro__keys" id="intro-keys">WASD atau panah untuk jalan. Shift untuk lari. E untuk masuk distrik.</p>
+    </div>
+    <div class="intro__bar" aria-hidden="true"><i id="load-bar"></i></div>
+  </section>
+
+  <!-- HUD -->
+  <div id="hud" class="hud" hidden>
+    <div class="hud__quest" aria-live="polite">
+      <span class="hud__label">Misi</span>
+      <strong id="quest-text">Kunjungi semua distrik</strong>
+      <div class="hud__bar"><i id="quest-bar"></i></div>
+      <span id="quest-count" class="mono">0 / 11</span>
+    </div>
+    <div class="hud__tools">
+      <button id="btn-map" class="icon-btn" type="button" aria-label="Lompat ke distrik" title="Lompat ke distrik (M)">Peta</button>
+      <button id="btn-sound" class="icon-btn" type="button" aria-pressed="false" title="Suara">Suara mati</button>
+      <button id="btn-list" class="icon-btn" type="button" title="Versi cepat">Versi cepat</button>
+    </div>
+    <div id="prompt" class="prompt" hidden><kbd>E</kbd><span id="prompt-text"></span></div>
+    <canvas id="minimap" class="minimap" width="160" height="160" aria-hidden="true"></canvas>
+    <p class="hud__help" id="help">WASD jalan &nbsp; Shift lari &nbsp; E masuk &nbsp; M peta</p>
+    <div id="stick" class="stick" hidden><i></i></div>
+    <button id="btn-act" class="act" type="button" hidden>Masuk</button>
+  </div>
+
+  <!-- Panel distrik -->
+  <aside id="panel" class="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" hidden>
+    <div class="panel__scroll" id="panel-scroll">
+      <button id="panel-close" class="panel__close" type="button" aria-label="Tutup (Esc)">Tutup</button>
+      <div id="panel-body"></div>
+    </div>
+  </aside>
+
+  <!-- Menu lompat -->
+  <div id="jump" class="jump" role="dialog" aria-modal="true" aria-label="Lompat ke distrik" hidden>
+    <div class="jump__box">
+      <h2>Lompat ke distrik</h2>
+      <ul id="jump-list"></ul>
+      <button id="jump-close" class="btn btn--ghost" type="button">Tutup</button>
+    </div>
+  </div>
+
+  <!-- Versi cepat -->
+  <div id="quick" class="quick" role="dialog" aria-modal="true" aria-label="Versi cepat portofolio" hidden>
+    <div class="quick__scroll">
+      <header class="quick__head">
+        <p class="intro__brand">Bisabaik Agency</p>
+        <button id="quick-close" class="btn btn--ghost" type="button">Masuk ke dunia 3D</button>
+      </header>
+      <div id="quick-body"></div>
+    </div>
+  </div>
+
+  <noscript>
+    <main style="padding:2rem;font-family:system-ui;color:#eee;background:#0e1a1f;min-height:100vh">
+      <h1>Bisabaik Agency</h1>
+      <p>Agensi digital: iklan berbayar, content plan, content calendar, poster digital, video, UGC, affiliate, manajemen e-commerce, website, sistem, dan AI. Aktifkan JavaScript untuk menjelajah portofolio 3D.</p>
+    </main>
+  </noscript>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
