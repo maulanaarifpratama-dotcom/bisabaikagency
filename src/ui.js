@@ -7,7 +7,7 @@ const block = {
   stats: (b) => `<div class="stats">${b.items.map(([v, l]) => `<div class="stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("")}</div>`,
   text: (b) => `<p class="d-text">${esc(b.text)}</p>`,
   gallery: (b) => `<div class="gallery">${b.items.map((i, n) => `<figure><button type="button" data-lb="${esc(i.src)}" data-cap="${esc(i.cap)}"><img src="${esc(i.src)}" alt="${esc(i.cap)}" loading="lazy" decoding="async"></button><figcaption>${esc(i.cap)}</figcaption></figure>`).join("")}</div>`,
-  clips: (b) => `<div class="clips">${b.items.map((c) => `<div class="clip"><div class="clip__v"><img src="${esc(c.poster)}" alt="" loading="lazy"><button class="clip__play" type="button" data-play="${esc(c.src)}" aria-label="Putar: ${esc(c.title)}"><span>&#9654;</span></button></div><h4>${esc(c.title)}</h4><p>${esc(c.note)}</p><a href="${esc(c.url)}" target="_blank" rel="noopener">Lihat asli</a></div>`).join("")}</div>`,
+  clips: (b) => `<div class="clips">${b.items.map((c) => `<div class="clip"><div class="clip__v"><img src="${esc(c.poster)}" alt="" loading="lazy"><button class="clip__play" type="button" data-play="${esc(c.src)}" aria-label="Putar: ${esc(c.title)}"><span>&#9654;</span></button></div><h4>${esc(c.title)}</h4><p>${esc(c.note)}</p>${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">Lihat asli</a>` : ""}</div>`).join("")}</div>`,
   steps: (b) => `${b.title ? `<p class="steps__title">${esc(b.title)}</p>` : ""}<ol class="steps">${b.items.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>`,
   families: (b) => `<div class="fam">${b.items.map(([t, d]) => `<div><b>${esc(t)}</b><span>${esc(d)}</span></div>`).join("")}</div>`,
   timeline: (b) => `<div class="tl">${b.items.map(([k, t, n]) => `<div class="tl__row"><time>${esc(k)}</time><div><p>${esc(t)}</p>${n ? `<span class="tl__bar" style="width:${Math.min(100, n * 3.3)}%"></span><span class="tl__n">${n} video</span>` : ""}</div></div>`).join("")}</div>`,
@@ -25,12 +25,13 @@ export function renderDistrict(d, headingTag = "h2") {
 function renderHQ(visited, total) {
   const done = visited >= total;
   return `<p class="d-tag">${esc(HQ.tag)}</p><h2 class="d-title" id="panel-title">${esc(HQ.name)}</h2>
-  <p class="d-blurb">${done ? "Semua distrik sudah Anda kunjungi. Sekarang giliran proyek Anda." : `Anda baru mengunjungi ${visited} dari ${total} distrik. Tidak apa-apa, brief bisa dikirim kapan saja.`}</p>
-  <div class="d-block"><p class="d-text">Tulis target, anggaran kasar, dan tenggat. Saya balas dengan rencana langkah pertama, bukan proposal sepanjang 40 halaman.</p></div>
+  <p class="d-blurb">${done ? "Semua distrik sudah lo jelajahi. Sekarang giliran project lo." : `Baru ${visited} dari ${total} distrik. Santai, brief bisa dikirim kapan saja.`}</p>
+  <div class="d-block"><p class="d-text">Tulis target, budget range, dan deadline. Kami balas dengan first step yang konkret, bukan deck 40 halaman.</p></div>
+  <div class="d-block"><p class="steps__title">Scope yang kami handle</p><ol class="steps"><li>Paid ads</li><li>Content plan dan calendar</li><li>Creative dan poster</li><li>Video dan motion</li><li>UGC dan affiliate</li><li>E-commerce ops</li><li>Website</li><li>System dan AI</li></ol></div>
   <div class="d-block cta">
-    <a class="btn btn--primary" href="${CONTACT.wa}" target="_blank" rel="noopener">Kirim brief lewat WhatsApp</a>
-    <a class="btn btn--ghost" href="${CONTACT.email}">Kirim lewat email</a>
-    <a class="btn btn--ghost" href="${CONTACT.ig}" target="_blank" rel="noopener">Instagram @arifpratamadigital</a>
+    <a class="btn btn--primary" href="${CONTACT.wa}" target="_blank" rel="noopener">Kirim brief via WhatsApp</a>
+    <a class="btn btn--ghost" href="${CONTACT.email}">Kirim via email</a>
+    <a class="btn btn--ghost" href="${CONTACT.ig}" target="_blank" rel="noopener">@bisabaikagency di Instagram</a>
   </div>`;
 }
 
@@ -100,7 +101,7 @@ export function createUI({ onOpen, onClose, onJump, onQuickToggle }) {
 
   // versi cepat
   const quick = $("#quick");
-  let quickBuilt = false;
+  let quickBuilt = $("#quick-body").children.length > 0; // sudah di-prerender saat build
   function toggleQuick(show) {
     if (show && !quickBuilt) {
       $("#quick-body").innerHTML = DISTRICTS.map((d) => `<section id="q-${d.id}">${renderDistrict(d, "h2").replace('id="panel-title"', "")}</section>`).join("") +
