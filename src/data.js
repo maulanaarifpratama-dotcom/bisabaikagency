@@ -32,6 +32,11 @@ export const DISTRICTS = [
         { src: A("wellspaces-keyword-structure"), cap: "Struktur keyword Wellspaces" },
         { src: A("linkedin-act-campaign-manager"), cap: "LinkedIn Campaign Manager" },
       ] },
+      { t: "text", text: "Ad creative juga kami produksi sendiri. Contoh: iklan cinematic untuk pasar AS, dibangun dari naskah, voice, dan render di studio kami." },
+      { t: "clips", items: [
+        { src: "/video/ads-lux-adsuite.mp4", poster: "/video/ads-lux-adsuite.jpg", title: "Iklan produk digital untuk pasar AS, gaya cinematic", note: "Ad creative, 2:25", url: "" },
+        { src: "/video/giving-tuesday.mp4", poster: "/video/giving-tuesday.jpg", title: "Giving Tuesday Planner", note: "Product ad, 47 dtk", url: "" },
+      ] },
     ],
   },
   {
@@ -90,6 +95,19 @@ export const DISTRICTS = [
         { src: "/img/brands/mf-whey.webp", cap: "Muscle First Pro Whey" },
         { src: A("meta-cpas-creative-variants"), cap: "Varian creative Meta CPAS" },
       ] },
+      { t: "text", text: "Key visual brand: Halal Pro (suplemen halal), Palestina.id (merchandise solidaritas), LittleChamp (daycare)." },
+      { t: "gallery", items: [
+        { src: "/img/creative/halalpro-3-sku.webp", cap: "Lini produk Halal Pro: CreaSpark, Whey Radiant, NaturSpark" },
+        { src: "/img/creative/halalpro-whey-radiant.webp", cap: "Whey Radiant, pack shot" },
+        { src: "/img/creative/halalpro-naturspark.webp", cap: "NaturSpark, pack shot" },
+        { src: "/img/creative/halalpro-stay-fit.webp", cap: "Stay Fit Stay Halal, key visual Halal Pro" },
+        { src: "/img/creative/halalpro-massa-otot.webp", cap: "Konten edukasi Halal Pro" },
+        { src: "/img/creative/palestina-trio.webp", cap: "Tumbler Palestina.id, tiga warna" },
+        { src: "/img/creative/palestina-model.webp", cap: "Foto kampanye Palestina.id" },
+        { src: "/img/creative/palestina-tatreez.webp", cap: "Motif tatreez, Palestina.id" },
+        { src: "/img/creative/littlechamp-caregivers.webp", cap: "Tim caregiver LittleChamp, foto kampanye" },
+        { src: "/img/creative/littlechamp-activity.webp", cap: "Aktivitas sensori LittleChamp" },
+      ] },
     ],
   },
   {
@@ -108,6 +126,21 @@ export const DISTRICTS = [
         { src: "/video/email-program-officer.mp4", poster: "/video/email-program-officer.jpg", title: "Email ke Program Officer: tiga kalimat cukup", note: "Tutorial, 41 dtk", url: "https://www.youtube.com/shorts/ERQgDrcajCg" },
         { src: "/video/ai-notulen.mp4", poster: "/video/ai-notulen.jpg", title: "Notulen pakai AI: 4 langkah aman", note: "Workflow demo, 50 dtk", url: "https://www.youtube.com/shorts/2V9FeVkJlqs" },
         { src: "/video/fit-check.mp4", poster: "/video/fit-check.jpg", title: "Cek 5 hal sebelum nulis proposal hibah", note: "Tutorial, 40 dtk", url: "https://www.youtube.com/shorts/rPbt_c_iXSo" },
+      ] },
+      { t: "text", text: "Explainer lanjutan dan serial animasi: anime, isekai, dan dunia air. Semua ditulis, disuarakan, dan dirender lewat kode." },
+      { t: "clips", items: [
+        { src: "/video/dana-hibah.mp4", poster: "/video/dana-hibah.jpg", title: "Dana hibah tersisa berapa?", note: "Explainer 3D, 45 dtk", url: "https://www.instagram.com/impactoryindonesia/reel/DfHsUbaqdPb/" },
+        { src: "/video/zakat-terpisah.mp4", poster: "/video/zakat-terpisah.jpg", title: "Zakat bukan donasi umum", note: "Explainer 3D, 44 dtk", url: "https://www.instagram.com/impactoryindonesia/reel/DfHwgy5KGEK/" },
+        { src: "/video/bintang-01.mp4", poster: "/video/bintang-01.jpg", title: "Serial Bintang, episode 1: Langit", note: "Anime, 66 dtk", url: "" },
+        { src: "/video/isekai-01.mp4", poster: "/video/isekai-01.jpg", title: "Isekai NGO, episode 1: Truk", note: "Anime, 37 dtk", url: "" },
+        { src: "/video/air-01.mp4", poster: "/video/air-01.jpg", title: "Serial Air, episode 1: Hujan", note: "Animasi, 90 dtk", url: "" },
+        { src: "/video/mitos-bubar.mp4", poster: "/video/mitos-bubar.jpg", title: "Mitos atau Fakta: yayasan bisa dibubarkan?", note: "Anime, 32 dtk", url: "" },
+        { src: "/video/ser12.mp4", poster: "/video/ser12.jpg", title: "Seri AI untuk NGO, episode 12", note: "Edukasi, 74 dtk", url: "" },
+      ] },
+      { t: "text", text: "Product video untuk toko digital: walkthrough singkat yang langsung nunjukin isi sistemnya." },
+      { t: "clips", items: [
+        { src: "/video/grant-tracker.mp4", poster: "/video/grant-tracker.jpg", title: "Grant Opportunity Tracker", note: "Product video, 43 dtk", url: "https://www.youtube.com/watch?v=ptiCH5kDaYE" },
+        { src: "/video/donor-crm.mp4", poster: "/video/donor-crm.jpg", title: "Donor CRM Operating System", note: "Product video, 49 dtk", url: "" },
       ] },
       { t: "text", text: "Learning video: dua tugas stase bidan milik Rani (Puskesmas Ciseeng), kami edit dengan AI. Langkah prosedur jadi step card, subtitle live, bagian panjang di-speed ramp. Tayang dengan izin." },
       { t: "clips", items: [
@@ -128,9 +161,11 @@ export const DISTRICTS = [
       { t: "stats", items: [["13,1 rb", "follower @arifpratamadigital, 708 post (cek 27 Nov 2026)"], ["48,8 rb", "follower @diskonhebat di TikTok (cek 5 Nov 2026)"], ["8,07x sampai 13,56x", "ROAS UGC creative per produk di Meta CPAS"], ["668", "caption ditulis ulang dan di-match ke produk Shopee untuk republish"]] },
       { t: "text", text: "Satu video FogX Lens Cleaner (Agustus 2025): 251 like, 41 save, 6 share. Format UGC dan influencer dipetakan sampai ROAS tiap produk Muscle First." },
       { t: "gallery", items: [
+        { src: "/img/track/tiktok-summit-2023.webp", cap: "TikTok Shoppertainment Summit 2023: diundang atas 5 produk TikTok Shop terlaris Muscle First" },
         { src: A("meta-ugc-creatives-roas"), cap: "UGC creative dan ROAS per produk" },
         { src: A("cpas-shopee-halalpro-musclefirst"), cap: "CPAS Shopee: Halal Pro dan Muscle First" },
       ] },
+      { t: "text", text: "Affiliate program kami jalankan dari dua sisi: sebagai brand (Muscle First, Halal Pro) dan sebagai creator (@diskonhebat). Community dan live commerce masuk di paket yang sama." },
       { t: "links", items: [["Video FogX di TikTok", "https://www.tiktok.com/@diskonhebat/video/7537361426411719943"], ["@diskonhebat", "https://www.tiktok.com/@diskonhebat"]] },
     ],
   },
@@ -229,7 +264,10 @@ export const DISTRICTS = [
         ["Halal Pro Gym", "App gym dan weight tracker"],
       ] },
       { t: "gallery", items: [
-        { src: "/img/brands/resin-house.webp", cap: "Project rumah Resin Indonesia, @resindotid (3,7 rb follower)" },
+        { src: "/img/creative/littlechamp-caregivers.webp", cap: "LittleChamp Daycare: tim caregiver" },
+        { src: "/img/creative/halalpro-3-sku.webp", cap: "Halal Pro: tiga SKU utama" },
+        { src: "/img/creative/palestina-trio.webp", cap: "Palestina.id: tumbler" },
+        { src: "/img/brands/resin-house.webp", cap: "Resin Indonesia, @resindotid (3,7 rb follower)" },
       ] },
       { t: "timeline", items: [
         ["Okt 2026", "LittleChamp Daycare terpilih 1 dari 14 UMKM Program Siap Pendanaan InnoFund (Instellar Impact x YBI). Terpilih, belum pencairan.", 0],
@@ -251,6 +289,13 @@ export const DISTRICTS = [
       { t: "text", text: "Full funnel: paid ads, affiliate dan live commerce, conversion, retensi berbasis CRM, AI automation. Sejak 2024 juga bangun sistem di balik growth itu sebagai founder Impactory." },
       { t: "gallery", items: [
         { src: "/img/brands/mendag-audiensi.webp", cap: "Audiensi Bisa Baik Bersama dengan Menteri Perdagangan, Januari 2026" },
+        { src: "/img/track/tiktok-stage-2023.webp", cap: "Panggung TikTok Shop, Juli 2023" },
+        { src: "/img/track/tiktok-summit-2023.webp", cap: "TikTok Shoppertainment Summit 2023, undangan untuk Muscle First" },
+        { src: "/img/track/whatsapp-summit-2024.webp", cap: "WhatsApp Business Summit Indonesia 2024" },
+        { src: "/img/track/google.webp", cap: "Kantor Google Indonesia" },
+        { src: "/img/track/portrait.webp", cap: "Bersama dr. Tirta" },
+        { src: "/img/track/google-partners-academy-2016.webp", cap: "Google Partners Academy 2016, Advanced Search" },
+        { src: "/img/track/ioe-microsoft-ai-2026.webp", cap: "IOE x Microsoft AI Fluency Training 2026" },
       ] },
       { t: "timeline", items: [
         ["2024 sampai kini", "Head of Growth: Halal Pro, Immersia, Bisa Baik Bersama, LittleChamp. Acquisition funnel, enrolment assistant AI 24 jam, sistem yang nyambungin ad spend ke okupansi.", 0],
